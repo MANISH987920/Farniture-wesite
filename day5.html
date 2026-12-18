@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maa Durga Furniture</title>
+    <link rel="stylesheet" href="day5.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <section class="non">
+            <div class="brand-box">
+                <h1>MAA <br> DURGA FURNITURE</h1>
+            </div>
+
+            <div class="tagline-box">
+                <h2>Custom-made furniture,<br>everything for you,<br>just say the word...</h2>
+            </div>
+
+            <nav>
+                <ul class="cont1">
+                    <li><a href="#Product" class="">Product</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Categories">Categories</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                    <li><button type="button" class="login" id="openCartBtn">CART (<span id="cartCount">0</span>)</button></li>
+                </ul>
+            </nav>
+
+            <img src="Grey and Black Flat Illustrative Furniture Store Logo.jpg" alt="Maa Durga Furniture Logo">
+        </section>
+    </header>
+
+    <main>
+        <section class="hero-slider" id="home" aria-label="Featured Furniture">
+            <div class="slides-track" id="slidesTrack">
+                <div class="slide" style="background-image: linear-gradient(120deg, rgba(47, 79, 79, 0.82), rgba(139, 69, 19, 0.55)), url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="hero-content">
+                        <h2>Handcrafted Comfort For Every Room</h2>
+                        <p>Solid teak sofas, L-shape lounges, and custom living room sets built to match your space.</p>
+                        <div class="hero-actions">
+                            <a href="#Product" class="btn-primary">Explore Products</a>
+                            <a href="#Contact" class="btn-secondary">Request Custom Order</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: linear-gradient(120deg, rgba(47, 79, 79, 0.82), rgba(139, 69, 19, 0.55)), url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="hero-content">
+                        <h2>Luxury Solid Wood Bedrooms</h2>
+                        <p>Hydraulic storage beds, sliding wardrobes, and dressing tables in matte walnut polish.</p>
+                        <div class="hero-actions">
+                            <a href="#Categories" class="btn-primary">Browse Categories</a>
+                            <a href="#Contact" class="btn-secondary">Book Free Measurement</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: linear-gradient(120deg, rgba(47, 79, 79, 0.82), rgba(139, 69, 19, 0.55)), url('https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="hero-content">
+                        <h2>Modern Dining &amp; Office Furniture</h2>
+                        <p>Marble-top dining tables, ergonomic study desks, and modular storage solutions.</p>
+                        <div class="hero-actions">
+                            <a href="#Product" class="btn-primary">View All Items</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button type="button" class="slider-btn prev" id="prevSlide" aria-label="Previous slide">&#10094;</button>
+            <button type="button" class="slider-btn next" id="nextSlide" aria-label="Next slide">&#10095;</button>
+            <div class="slider-dots" id="sliderDots"></div>
+        </section>
+
+        <section class="section" id="Categories">
+            <div class="section-header">
+                <h2>Categories</h2>
+                <p>Explore every type of home &amp; office furniture</p>
+            </div>
+            <div class="category-grid" id="categoryGrid"></div>
+        </section>
+
+        <section class="section section-alt" id="Product">
+            <div class="section-header product-header-row">
+                <div>
+                    <h2>All Furniture Products</h2>
+                    <p>Filter by category, search items, view details, and add to cart</p>
+                </div>
+                <input type="search" id="searchInput" class="search-input" placeholder="Search sofa, bed, table, chair...">
+            </div>
+            <div class="filter-bar" id="filterBar"></div>
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="section" id="About">
+            <div class="about-box">
+                <div>
+                    <h2>About Maa Durga Furniture</h2>
+                    <p>We craft durable residential and office furniture using seasoned hardwood, clean joinery, and custom finishes. Whether you need a ready-made piece or a size tailored to your room, we build to order.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <strong>15+</strong>
+                        <span>Years Craft</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>100%</strong>
+                        <span>Custom Sizing</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong>5 Yr</strong>
+                        <span>Frame Warranty</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="Contact">
+            <div class="section-header">
+                <h2>Contact &amp; Custom Orders</h2>
+                <p>Send your dimensions or inquiry directly</p>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h3>Workshop Details</h3>
+                    <p><strong>Address:</strong> Main Market Road, Near Bus Stand</p>
+                    <p><strong>Phone:</strong> +91 98765 43210</p>
+                    <p><strong>Hours:</strong> Mon - Sat, 9:30 AM - 8:00 PM</p>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" id="customerName" placeholder="Your Name" required>
+                    <input type="tel" id="customerPhone" placeholder="Phone Number" required>
+                    <textarea id="customerMessage" rows="4" placeholder="Tell us about the furniture or custom size you need..." required></textarea>
+                    <button type="submit" class="btn-primary">Send Inquiry</button>
+                    <p class="form-status" id="formStatus"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Maa Durga Furniture &copy; 2026. All rights reserved.</p>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-backdrop" id="cartBackdrop" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart" hidden>
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button type="button" class="close-cart" id="closeCartBtn" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+            <button type="button" class="btn-primary full-width" id="checkoutBtn">Place Order</button>
+        </div>
+    </aside>
+
+    <!-- Product Details Modal -->
+    <div class="modal-backdrop" id="productModalBackdrop" hidden></div>
+    <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <button type="button" class="close-modal" id="closeModalBtn" aria-label="Close product details">&times;</button>
+        <div class="modal-img-wrap">
+            <img id="modalImg" src="" alt="">
+        </div>
+        <div class="modal-body">
+            <span class="badge" id="modalCategory"></span>
+            <h2 id="modalTitle"></h2>
+            <div class="modal-price" id="modalPrice"></div>
+            <p id="modalDesc"></p>
+            <ul class="modal-specs" id="modalSpecs"></ul>
+            <div class="modal-actions">
+                <button type="button" class="btn-primary" id="modalAddToCartBtn">Add to Cart</button>
+                <button type="button" class="btn-secondary modal-close-alt" id="modalCloseAltBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Advisor -->
+    <button type="button" class="ai-launcher" id="aiLauncher" aria-expanded="false">AI Agent</button>
+    <aside class="ai-panel" id="aiPanel" aria-label="Furniture AI Agent" hidden>
+        <div class="ai-header">
+            <div>
+                <strong>Durga AI Advisor</strong>
+                <small>Custom size, wood &amp; cart help</small>
+            </div>
+            <button type="button" class="close-cart" id="closeAiBtn" aria-label="Close AI Agent">&times;</button>
+        </div>
+        <div class="ai-quick-prompts" id="aiQuickPrompts">
+            <button type="button" data-prompt="Sofa under 35000">Sofa &lt; ₹35k</button>
+            <button type="button" data-prompt="Hydraulic bed storage">Hydraulic Bed</button>
+            <button type="button" data-prompt="Custom size inquiry">Custom Size</button>
+        </div>
+        <div class="ai-messages" id="aiMessages"></div>
+        <form class="ai-form" id="aiForm">
+            <input type="text" id="aiInput" placeholder="Ask about wood, price, or add to cart..." required>
+            <button type="submit" class="btn-primary">Send</button>
+        </form>
+    </aside>
+
+    <script src="day5.js"></script>
+</body>
+</html>
