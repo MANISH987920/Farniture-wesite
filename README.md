@@ -8,7 +8,7 @@ A responsive frontend furniture store website built using HTML, CSS, and JavaScr
 - Responsive design for desktop and mobile screens
 
 ## Live Demo
-[View Live Website](APNA_GITHUB_PAGES_LINK_YAHAN_PASTE_KARO)
+[View Live Website](https://manish987920.github.io/Farniture-wesite/)
 
 ## Tech Stack
 - **HTML5**
